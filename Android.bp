@@ -838,24 +838,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
 }
 
-cc_prebuilt_library_shared {
-    name: "audio_common-aidl-cpp",
-    owner: "infinix",
-    vendor: true,
-    arch: {
-        arm: {
-            srcs: ["proprietary/vendor/lib/audio_common-aidl-cpp.so"],
-        },
-        arm64: {
-            srcs: ["proprietary/vendor/lib64/audio_common-aidl-cpp.so"],
-        },
-    },
-    compile_multilib: "both",
-    strip: {
-        none: true,
-    },
-    check_elf_files: false,
-}
 
 cc_prebuilt_library_shared {
     name: "fake_serial_yuv_IdxMgr",

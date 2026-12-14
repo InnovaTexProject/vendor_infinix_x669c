@@ -714,7 +714,6 @@ PRODUCT_PACKAGES += \
     atcid \
     audio.primary.mt6765 \
     audio.r_submix.mt6765 \
-    audio_common-aidl-cpp \
     audiocmdservice_atci \
     autobt \
     bip \
