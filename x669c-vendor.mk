@@ -630,7 +630,6 @@ PRODUCT_PACKAGES += \
     android.hardware.wifi@1.0-service.xml \
     lbs_hidl_service@1.0.xml \
     lights-mtk-default.xml \
-    manifest_android.hardware.drm@1.4-service.clearkey.xml \
     manifest_android.hardware.drm@1.4-service.widevine.xml \
     manifest_hwcomposer.xml \
     manifest_media_c2_V1_1_default.xml \
