@@ -10245,17 +10245,6 @@ cc_prebuilt_binary {
     check_elf_files: false,
 }
 
-cc_prebuilt_binary {
-    name: "android.hardware.wifi@1.0-service-lazy",
-    owner: "infinix",
-    vendor: true,
-    srcs: ["proprietary/vendor/bin/hw/android.hardware.wifi@1.0-service-lazy"],
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    check_elf_files: false,
-}
 
 cc_prebuilt_binary {
     name: "atcid",
