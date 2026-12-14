@@ -627,7 +627,6 @@ PRODUCT_PACKAGES += \
     NetworkStackResOverlay \
     TetheringResOverlay \
     android.hardware.usb@1.2-service-mediatekv2.xml \
-    android.hardware.wifi@1.0-service.xml \
     lbs_hidl_service@1.0.xml \
     lights-mtk-default.xml \
     manifest_android.hardware.drm@1.4-service.widevine.xml \
