@@ -7947,24 +7947,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
 }
 
-cc_prebuilt_library_shared {
-    name: "libvibrator.vendor",
-    owner: "infinix",
-    vendor: true,
-    arch: {
-        arm: {
-            srcs: ["proprietary/vendor/lib/libvibrator.so"],
-        },
-        arm64: {
-            srcs: ["proprietary/vendor/lib64/libvibrator.so"],
-        },
-    },
-    compile_multilib: "both",
-    strip: {
-        none: true,
-    },
-    check_elf_files: false,
-}
 
 cc_prebuilt_library_shared {
     name: "libvolte_core_shr",

@@ -1153,7 +1153,6 @@ PRODUCT_PACKAGES += \
     libverno \
     libvia-ril \
     libviamipc-ril \
-    libvibrator.vendor \
     libvolte_core_shr \
     libvolte_xdmc_shr \
     libvp8dec_sa.ca7 \
